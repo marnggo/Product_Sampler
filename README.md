@@ -2,15 +2,15 @@
 
 A design concept for an AI meeting-notes product. Nothing here is for sale.
 
-![Brevity hero: headline, product window and ember shader](docs/hero.png)
+![Brevity hero: BRIEF knockout letters over an ember shader](docs/hero.png)
 
 Meetings run long. Notes run longer. Brevity reads the transcript and hands back two lines, tasks with real owners and a Slack post. Short by design.
 
 ## The page
 
-One landing page, built with Next.js. A product window replays a meeting on the hero while an ember shader drifts behind. Below sit logos, features that reveal on scroll, pricing, questions and a waitlist modal. Goal: 60fps and Lighthouse 95 to 100.
+One landing page, built with Next.js. A giant BRIEF knockout opens the page, letters cut from a molten ember shader and filled with meeting transcript. Every meeting, cut to what ships. Below sit a replay demo, features, pricing, questions and a waitlist modal. Goal: 60fps and Lighthouse 95 to 100.
 
-![Brevity pricing section](docs/pricing.png)
+![Brevity pricing section with a PRICING knockout](docs/pricing.png)
 
 ## The mark
 
