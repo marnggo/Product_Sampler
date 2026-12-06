@@ -10,8 +10,7 @@ import { SlashList } from "@/components/sections/SlashList";
 import { WaitlistModal } from "@/components/WaitlistModal";
 import { AboutDialog } from "@/components/AboutDialog";
 
-// shortcut: placeholder until the personal site is live, swap in its URL then.
-const WEBSITE = "#";
+const WEBSITE = "https://marn.works/";
 const GITHUB = "https://github.com/marnggo";
 
 const credit =
@@ -26,7 +25,7 @@ export default function Home() {
             Designed and built by <span className="font-medium text-chalk">Marn</span>
           </p>
           <nav aria-label="Marn" className="flex gap-2">
-            <a href={WEBSITE} className={credit}>
+            <a href={WEBSITE} target="_blank" rel="noreferrer" className={credit}>
               Website
             </a>
             <a href={GITHUB} target="_blank" rel="noreferrer" className={credit}>
