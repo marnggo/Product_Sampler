@@ -12,14 +12,6 @@ One landing page, built with Next.js. A giant BRIEF knockout opens the page, let
 
 ![Brevity pricing section with a PRICING knockout](docs/pricing.png)
 
-## The mark
-
-Three bars, long to short. Copy gets trimmed the same way. Coal ground, chalk type, one ember accent.
-
-## The demo
-
-Replay only. No API, no keys. Fixtures stand in for the transcript.
-
 ## Built with
 
 Next.js App Router, TypeScript and Tailwind.
